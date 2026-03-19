@@ -1,0 +1,56 @@
+# ===========================================
+# Multi-Agent RAG System Dependencies
+# ===========================================
+
+# ---------- LangGraph & LangChain Core ----------
+langgraph>=0.2.0                    # 状态机编排框架（核心）
+langgraph-checkpoint-sqlite>=2.0.0  # SQLite Checkpointer
+langchain>=0.3.0                    # LLM 工具链基础
+langchain-core>=0.3.0               # LangChain 核心抽象
+langchain-community>=0.3.0          # 社区集成
+
+# ---------- LLM Providers ----------
+zhipuai>=2.0.0                      # 智谱 AI SDK
+openai>=1.0.0                       # OpenAI 兼容接口
+
+# ---------- Vector Store ----------
+chromadb>=0.4.0                     # 向量数据库
+sentence-transformers>=2.2.0        # Embedding 模型
+
+# ---------- Web Framework ----------
+fastapi>=0.109.0                    # 异步 Web 框架
+uvicorn[standard]>=0.27.0          # ASGI 服务器
+python-multipart>=0.0.6            # 表单处理
+websockets>=12.0                    # WebSocket 支持
+
+# ---------- Data Validation ----------
+pydantic>=2.0.0                     # 数据验证
+pydantic-settings>=2.0.0           # 配置管理
+
+# ---------- Observability ----------
+structlog>=24.1.0                   # 结构化日志
+python-json-logger>=2.0.7          # JSON 日志格式
+
+# ---------- Utilities ----------
+python-dotenv>=1.0.0               # 环境变量加载
+httpx>=0.26.0                       # 异步 HTTP 客户端
+tenacity>=8.2.0                     # 重试机制
+uuid6>=2024.1.12                   # UUID 生成（时间排序）
+
+# ---------- Testing ----------
+pytest>=8.0.0                       # 测试框架
+pytest-asyncio>=0.23.0             # 异步测试支持
+pytest-cov>=4.1.0                  # 测试覆盖率
+httpx>=0.26.0                       # TestClient 依赖
+
+# ---------- Development ----------
+ruff>=0.2.0                         # Linter & Formatter
+mypy>=1.8.0                         # 类型检查
+
+# ---------- Additional Dependencies ----------
+# Note: These依赖需要单独安装
+langgraph-checkpoint-sqlite>=2.0.0
+uuid6>=2024.1.12                    # UUID 生成（时间排序）
+sentence-transformers>=2.2.0        # Embedding 模型
+
+numpy>=1.24.0                      # 数值计算

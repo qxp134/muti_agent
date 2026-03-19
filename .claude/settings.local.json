@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(conda create:*)",
+      "Bash(conda run:*)",
+      "Bash(C:/Users/QXP/.conda/envs/multi_agent/python.exe:*)",
+      "Bash(npm create vite@latest . -- --template react-ts --force:*)",
+      "Bash(npm install:*)",
+      "Bash(dir:*)",
+      "Bash(npm run lint:*)",
+      "Bash(npx run build)",
+      "Bash(npm run build:*)",
+      "Bash(python -m py_compile:*)",
+      "Bash(python -c:*)",
+      "Bash(curl:*)",
+      "Bash(python:*)",
+      "Bash(pip show:*)",
+      "Bash(pip install:*)",
+      "Bash(findstr:*)",
+      "Bash(conda activate:*)",
+      "Bash(netstat:*)",
+      "Bash(taskkill:*)",
+      "Bash(tasklist:*)",
+      "Bash(chcp:*)",
+      "Bash(echo:*)",
+      "Bash(__NEW_LINE_206aa72c84faea5a__ echo \"\")",
+      "Bash(powershell -Command \"netstat -an | Select-String ''LISTENING'' | Select-String ''127.0.0.1'' | Select-Object -First 15\")",
+      "Bash(__NEW_LINE_f737c3991d5a097b__ echo \"\")",
+      "Bash(set:*)"
+    ]
+  }
+}
